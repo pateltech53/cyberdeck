@@ -1,0 +1,39 @@
+# ---- secrets and personal data: never commit ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+devtoken
+knowledge/private/
+
+# ---- model weights: never commit (published as GitHub Release files instead) ----
+model/adapter/
+model/base/
+model/build/
+model/dist/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# ---- build output and tools ----
+node_modules/
+dist/
+release/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+logs/
+
+# ---- editors and OS ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+xcuserdata/
+DerivedData/

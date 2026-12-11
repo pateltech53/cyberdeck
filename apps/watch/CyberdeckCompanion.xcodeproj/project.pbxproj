@@ -1,0 +1,697 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1DE9820F61E159ACDA56C5D9 /* SystemViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469A028EC36D4D5C3B6A4986 /* SystemViews.swift */; };
+		1F57F33FE733B992C91D8BE1 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4A5700BAFAB5ACA9D89727 /* SharedSnapshot.swift */; };
+		21CB74B748EE7E9894E94307 /* StatusCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E8AF00F7FEE6DF2C5BE823 /* StatusCache.swift */; };
+		3006204357103B6F6DF50C33 /* StatusRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C61E900F657FA75B2D629D35 /* StatusRepository.swift */; };
+		324DDACF5CC4BD723CBAB768 /* DeckComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3E0C60490283D0AAF5A4165 /* DeckComponents.swift */; };
+		363835AF83C2C3C0F6196CAA /* CyberdeckCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B5CA47B46B7EB84375D4838 /* CyberdeckCompanionApp.swift */; };
+		3AFB606F6C0BDE6F2D313077 /* BerryBotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51AF48D6D7FA0E62CD9F86CC /* BerryBotView.swift */; };
+		5B27E0B0A910B1DC720B193E /* CompanionMood.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35F13963D859DA5A1645406 /* CompanionMood.swift */; };
+		5D7B6358FD18514229A043FA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D75E50FD3C8A4BF51D15DC3 /* SettingsView.swift */; };
+		644F8E9ED9FBBC12BF737503 /* CompanionMood.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35F13963D859DA5A1645406 /* CompanionMood.swift */; };
+		7EEAF0BFF67374FAF4CB35FF /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCE60658629EBE543AF4C51D /* AppSettings.swift */; };
+		8B556FF0DA8AAB7752180ACD /* PiAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54EF4B68B87553D85B2ABFA0 /* PiAPIClient.swift */; };
+		96594127C6E4470F28DBC194 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 50E2E01DE411AEF812C77706 /* Assets.xcassets */; };
+		986D0F3D7EDD389991761633 /* DeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93BB46189C664441261489A8 /* DeckTheme.swift */; };
+		9F58CB3AB1B1CBBEBE4DC86E /* PairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03170E4C3F45F958468A2EC7 /* PairingView.swift */; };
+		A1FB41655D7B017BFAC6CA1E /* AIModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6A079885C5C1482101DFC17 /* AIModeView.swift */; };
+		A2B0F84FAE499C80C4275D3D /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4A5700BAFAB5ACA9D89727 /* SharedSnapshot.swift */; };
+		A4D3D702C862190ABF0D3236 /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F83AA4073CB1DD42991F5DD /* APIModels.swift */; };
+		A86AEB4CB323BE7FCC43A867 /* DeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93BB46189C664441261489A8 /* DeckTheme.swift */; };
+		AD46310A69864663EB2338D5 /* DemoDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63D6F6FC7278305C8CF066E4 /* DemoDataSource.swift */; };
+		AD5D365A62C813E0703BD26C /* CompanionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D45068828F39C707E71FA6C /* CompanionTests.swift */; };
+		B7BC0C606AB5D58DAB67EADF /* CyberdeckWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44AF5D1E4BE253015F1D038 /* CyberdeckWidgets.swift */; };
+		BD3502F9876C24D93DD2AE48 /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F83AA4073CB1DD42991F5DD /* APIModels.swift */; };
+		E076D66B55F277874061BCD4 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2805DE26A08D8112B0E5C56D /* KeychainStore.swift */; };
+		EE53DD266A17DE12F1D54BFF /* CyberdeckWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6263CA060F470AEAB52B4398 /* CyberdeckWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F04A250FFA80B34E1A210D91 /* BerryRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5303D3CDD49CED9A6533115 /* BerryRenderer.swift */; };
+		F77825C582806560FF30C587 /* BerryPose.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC7CB273FCCFAF1A11576950 /* BerryPose.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33F50F6338FC17EAF1E88B4B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1504F4CAAAF0C1A0C66FA98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3161097A9F42DBF8DE36F91D;
+			remoteInfo = CyberdeckCompanion;
+		};
+		823171ED6E0480ACD84602A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1504F4CAAAF0C1A0C66FA98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 97B8F1038D798169796D2D7E;
+			remoteInfo = CyberdeckWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BAA72B07DD14CCFCAE4DBE53 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EE53DD266A17DE12F1D54BFF /* CyberdeckWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03170E4C3F45F958468A2EC7 /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
+		055C42AACB6E651162731147 /* CyberdeckCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CyberdeckCompanion.entitlements; sourceTree = "<group>"; };
+		0C7C496CB2522BE85D08B841 /* CyberdeckWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CyberdeckWidgets.entitlements; sourceTree = "<group>"; };
+		1F83AA4073CB1DD42991F5DD /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIModels.swift; sourceTree = "<group>"; };
+		2805DE26A08D8112B0E5C56D /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		2D75E50FD3C8A4BF51D15DC3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		469A028EC36D4D5C3B6A4986 /* SystemViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemViews.swift; sourceTree = "<group>"; };
+		50E2E01DE411AEF812C77706 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		51AF48D6D7FA0E62CD9F86CC /* BerryBotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BerryBotView.swift; sourceTree = "<group>"; };
+		54EF4B68B87553D85B2ABFA0 /* PiAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiAPIClient.swift; sourceTree = "<group>"; };
+		6263CA060F470AEAB52B4398 /* CyberdeckWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CyberdeckWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		63D6F6FC7278305C8CF066E4 /* DemoDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDataSource.swift; sourceTree = "<group>"; };
+		6D45068828F39C707E71FA6C /* CompanionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionTests.swift; sourceTree = "<group>"; };
+		8B4A5700BAFAB5ACA9D89727 /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
+		8B5CA47B46B7EB84375D4838 /* CyberdeckCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyberdeckCompanionApp.swift; sourceTree = "<group>"; };
+		93BB46189C664441261489A8 /* DeckTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckTheme.swift; sourceTree = "<group>"; };
+		9C4ECDFC284AE43A10403BC6 /* CyberdeckCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CyberdeckCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5303D3CDD49CED9A6533115 /* BerryRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BerryRenderer.swift; sourceTree = "<group>"; };
+		BCE60658629EBE543AF4C51D /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		C3E0C60490283D0AAF5A4165 /* DeckComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckComponents.swift; sourceTree = "<group>"; };
+		C44AF5D1E4BE253015F1D038 /* CyberdeckWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyberdeckWidgets.swift; sourceTree = "<group>"; };
+		C61E900F657FA75B2D629D35 /* StatusRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusRepository.swift; sourceTree = "<group>"; };
+		C6E8AF00F7FEE6DF2C5BE823 /* StatusCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusCache.swift; sourceTree = "<group>"; };
+		E10EC010E909031C73193729 /* CyberdeckCompanionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CyberdeckCompanionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E35F13963D859DA5A1645406 /* CompanionMood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionMood.swift; sourceTree = "<group>"; };
+		E7BE9CC36BEF0EFFBEA8319E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EC7CB273FCCFAF1A11576950 /* BerryPose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BerryPose.swift; sourceTree = "<group>"; };
+		EEAE2A6B4686915BEC9E57C1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F6A079885C5C1482101DFC17 /* AIModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIModeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0EEA18E6206B554A56C3159C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8B5CA47B46B7EB84375D4838 /* CyberdeckCompanionApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		193EF5C27BF7E058E3C796D1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1F83AA4073CB1DD42991F5DD /* APIModels.swift */,
+				E35F13963D859DA5A1645406 /* CompanionMood.swift */,
+				93BB46189C664441261489A8 /* DeckTheme.swift */,
+				8B4A5700BAFAB5ACA9D89727 /* SharedSnapshot.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		1DB11274A4F759DC0CA4873E /* Animations */ = {
+			isa = PBXGroup;
+			children = (
+				51AF48D6D7FA0E62CD9F86CC /* BerryBotView.swift */,
+				EC7CB273FCCFAF1A11576950 /* BerryPose.swift */,
+				A5303D3CDD49CED9A6533115 /* BerryRenderer.swift */,
+			);
+			path = Animations;
+			sourceTree = "<group>";
+		};
+		327AEDD2178CAEF86D8DD4EB /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				055C42AACB6E651162731147 /* CyberdeckCompanion.entitlements */,
+				EEAE2A6B4686915BEC9E57C1 /* Info.plist */,
+				1DB11274A4F759DC0CA4873E /* Animations */,
+				0EEA18E6206B554A56C3159C /* App */,
+				798095D6B97C31CF3DE88129 /* Components */,
+				8D4D17D031A4237F93463CEF /* Networking */,
+				3423FB429F1F0D6F52E13538 /* Persistence */,
+				45D42C1F3C166DBE78417C52 /* Resources */,
+				BA45D6C9CC90B80CAB3DEA25 /* Services */,
+				B70206FF399555E68EF541F6 /* Settings */,
+				C41ADF5A72F8C75E73C24AEE /* Views */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		3423FB429F1F0D6F52E13538 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				2805DE26A08D8112B0E5C56D /* KeychainStore.swift */,
+				C6E8AF00F7FEE6DF2C5BE823 /* StatusCache.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		45D42C1F3C166DBE78417C52 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				50E2E01DE411AEF812C77706 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		798095D6B97C31CF3DE88129 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C3E0C60490283D0AAF5A4165 /* DeckComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7F22B801CCFCE2AFB330E36F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C4ECDFC284AE43A10403BC6 /* CyberdeckCompanion.app */,
+				E10EC010E909031C73193729 /* CyberdeckCompanionTests.xctest */,
+				6263CA060F470AEAB52B4398 /* CyberdeckWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		84841AD8985C0E10B597F486 /* WatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				0C7C496CB2522BE85D08B841 /* CyberdeckWidgets.entitlements */,
+				C44AF5D1E4BE253015F1D038 /* CyberdeckWidgets.swift */,
+				E7BE9CC36BEF0EFFBEA8319E /* Info.plist */,
+			);
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		8D4D17D031A4237F93463CEF /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				54EF4B68B87553D85B2ABFA0 /* PiAPIClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		B70206FF399555E68EF541F6 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BCE60658629EBE543AF4C51D /* AppSettings.swift */,
+				03170E4C3F45F958468A2EC7 /* PairingView.swift */,
+				2D75E50FD3C8A4BF51D15DC3 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		BA45D6C9CC90B80CAB3DEA25 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				63D6F6FC7278305C8CF066E4 /* DemoDataSource.swift */,
+				C61E900F657FA75B2D629D35 /* StatusRepository.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C41ADF5A72F8C75E73C24AEE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F6A079885C5C1482101DFC17 /* AIModeView.swift */,
+				469A028EC36D4D5C3B6A4986 /* SystemViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C5BFC7C02AC812DB26733E19 = {
+			isa = PBXGroup;
+			children = (
+				193EF5C27BF7E058E3C796D1 /* Shared */,
+				ECADD89F381E8F9C595F3BD0 /* Tests */,
+				327AEDD2178CAEF86D8DD4EB /* WatchApp */,
+				84841AD8985C0E10B597F486 /* WatchWidgets */,
+				7F22B801CCFCE2AFB330E36F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ECADD89F381E8F9C595F3BD0 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				6D45068828F39C707E71FA6C /* CompanionTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3161097A9F42DBF8DE36F91D /* CyberdeckCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B2C42C979EAC091553F31EB /* Build configuration list for PBXNativeTarget "CyberdeckCompanion" */;
+			buildPhases = (
+				1D815E3B6AB895F856DEBEA1 /* Sources */,
+				71953E99F8EF7A10500C2960 /* Resources */,
+				BAA72B07DD14CCFCAE4DBE53 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0C20E92F8B5C530CFDD4BA33 /* PBXTargetDependency */,
+			);
+			name = CyberdeckCompanion;
+			packageProductDependencies = (
+			);
+			productName = CyberdeckCompanion;
+			productReference = 9C4ECDFC284AE43A10403BC6 /* CyberdeckCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7EC7FF66546C8AE5C860BB87 /* CyberdeckCompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63E1FCE2D6436A8909A61606 /* Build configuration list for PBXNativeTarget "CyberdeckCompanionTests" */;
+			buildPhases = (
+				5135E56372324E975378A57A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF81A9F799719F242D98207F /* PBXTargetDependency */,
+			);
+			name = CyberdeckCompanionTests;
+			packageProductDependencies = (
+			);
+			productName = CyberdeckCompanionTests;
+			productReference = E10EC010E909031C73193729 /* CyberdeckCompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		97B8F1038D798169796D2D7E /* CyberdeckWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D36215AB0E3E4456BFD27FCD /* Build configuration list for PBXNativeTarget "CyberdeckWidgets" */;
+			buildPhases = (
+				31D0F447C2A56819F7A516F6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CyberdeckWidgets;
+			packageProductDependencies = (
+			);
+			productName = CyberdeckWidgets;
+			productReference = 6263CA060F470AEAB52B4398 /* CyberdeckWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1504F4CAAAF0C1A0C66FA98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3161097A9F42DBF8DE36F91D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					7EC7FF66546C8AE5C860BB87 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					97B8F1038D798169796D2D7E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 639CBDD08CBF2C8FD4E9A0C4 /* Build configuration list for PBXProject "CyberdeckCompanion" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C5BFC7C02AC812DB26733E19;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7F22B801CCFCE2AFB330E36F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3161097A9F42DBF8DE36F91D /* CyberdeckCompanion */,
+				97B8F1038D798169796D2D7E /* CyberdeckWidgets */,
+				7EC7FF66546C8AE5C860BB87 /* CyberdeckCompanionTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71953E99F8EF7A10500C2960 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96594127C6E4470F28DBC194 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D815E3B6AB895F856DEBEA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1FB41655D7B017BFAC6CA1E /* AIModeView.swift in Sources */,
+				A4D3D702C862190ABF0D3236 /* APIModels.swift in Sources */,
+				7EEAF0BFF67374FAF4CB35FF /* AppSettings.swift in Sources */,
+				3AFB606F6C0BDE6F2D313077 /* BerryBotView.swift in Sources */,
+				F77825C582806560FF30C587 /* BerryPose.swift in Sources */,
+				F04A250FFA80B34E1A210D91 /* BerryRenderer.swift in Sources */,
+				5B27E0B0A910B1DC720B193E /* CompanionMood.swift in Sources */,
+				363835AF83C2C3C0F6196CAA /* CyberdeckCompanionApp.swift in Sources */,
+				324DDACF5CC4BD723CBAB768 /* DeckComponents.swift in Sources */,
+				986D0F3D7EDD389991761633 /* DeckTheme.swift in Sources */,
+				AD46310A69864663EB2338D5 /* DemoDataSource.swift in Sources */,
+				E076D66B55F277874061BCD4 /* KeychainStore.swift in Sources */,
+				9F58CB3AB1B1CBBEBE4DC86E /* PairingView.swift in Sources */,
+				8B556FF0DA8AAB7752180ACD /* PiAPIClient.swift in Sources */,
+				5D7B6358FD18514229A043FA /* SettingsView.swift in Sources */,
+				1F57F33FE733B992C91D8BE1 /* SharedSnapshot.swift in Sources */,
+				21CB74B748EE7E9894E94307 /* StatusCache.swift in Sources */,
+				3006204357103B6F6DF50C33 /* StatusRepository.swift in Sources */,
+				1DE9820F61E159ACDA56C5D9 /* SystemViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31D0F447C2A56819F7A516F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD3502F9876C24D93DD2AE48 /* APIModels.swift in Sources */,
+				644F8E9ED9FBBC12BF737503 /* CompanionMood.swift in Sources */,
+				B7BC0C606AB5D58DAB67EADF /* CyberdeckWidgets.swift in Sources */,
+				A86AEB4CB323BE7FCC43A867 /* DeckTheme.swift in Sources */,
+				A2B0F84FAE499C80C4275D3D /* SharedSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5135E56372324E975378A57A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD5D365A62C813E0703BD26C /* CompanionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0C20E92F8B5C530CFDD4BA33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 97B8F1038D798169796D2D7E /* CyberdeckWidgets */;
+			targetProxy = 823171ED6E0480ACD84602A3 /* PBXContainerItemProxy */;
+		};
+		FF81A9F799719F242D98207F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3161097A9F42DBF8DE36F91D /* CyberdeckCompanion */;
+			targetProxy = 33F50F6338FC17EAF1E88B4B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		180867B463E075AEE114A9F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion.tests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CyberdeckCompanion.app/CyberdeckCompanion";
+			};
+			name = Debug;
+		};
+		26A2799B555B8A841B532E87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion.tests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CyberdeckCompanion.app/CyberdeckCompanion";
+			};
+			name = Release;
+		};
+		33DBDA373958481D5B34A3F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		42CE5772E5BB6DC563217874 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WatchWidgets/CyberdeckWidgets.entitlements;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		4C268258E8EEBE00BD4CE23A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		8C8CDA5C2A7DCFDA0DB1F906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/CyberdeckCompanion.entitlements;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		939A2B016D5AE804BCA9873C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WatchWidgets/CyberdeckWidgets.entitlements;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		E926C9BC2E09D230B263154C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/CyberdeckCompanion.entitlements;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cyberdeck.companion;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B2C42C979EAC091553F31EB /* Build configuration list for PBXNativeTarget "CyberdeckCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E926C9BC2E09D230B263154C /* Debug */,
+				8C8CDA5C2A7DCFDA0DB1F906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		639CBDD08CBF2C8FD4E9A0C4 /* Build configuration list for PBXProject "CyberdeckCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33DBDA373958481D5B34A3F3 /* Debug */,
+				4C268258E8EEBE00BD4CE23A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		63E1FCE2D6436A8909A61606 /* Build configuration list for PBXNativeTarget "CyberdeckCompanionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				180867B463E075AEE114A9F3 /* Debug */,
+				26A2799B555B8A841B532E87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D36215AB0E3E4456BFD27FCD /* Build configuration list for PBXNativeTarget "CyberdeckWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				939A2B016D5AE804BCA9873C /* Debug */,
+				42CE5772E5BB6DC563217874 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1504F4CAAAF0C1A0C66FA98 /* Project object */;
+}

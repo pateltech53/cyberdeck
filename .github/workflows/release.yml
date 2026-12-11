@@ -1,0 +1,30 @@
+# Builds the Raspberry Pi desktop app and attaches it to a GitHub Release.
+# Push a tag like v1.0.0. Upload the model files (.gguf + SHA256SUMS) to the same release by hand.
+name: release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  desktop-arm64:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - working-directory: apps/desktop
+        run: npm ci && npm run package:pi
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: apps/desktop/release/cyberdeck-chat-linux-arm64.tar.gz
+  backend-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - working-directory: backend
+        run: pip install fastapi uvicorn pydantic psutil httpx pytest && python -m pytest -q

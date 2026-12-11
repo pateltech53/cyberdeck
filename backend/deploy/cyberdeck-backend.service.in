@@ -1,0 +1,25 @@
+# Template: scripts/install.sh fills in @USER@ and @APP_DIR@ and installs it as
+# /etc/systemd/system/cyberdeck-backend.service
+[Unit]
+Description=Cyberdeck backend (chat, voice, knowledge, Apple Watch API)
+After=network-online.target ollama.service
+Wants=network-online.target ollama.service
+
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@APP_DIR@/backend
+ExecStart=@APP_DIR@/backend/.venv/bin/python -m app
+Restart=on-failure
+RestartSec=5
+# Never reach out to the internet for models at run time (voice works offline).
+Environment=HF_HUB_OFFLINE=1
+# Voice transcription runs in this process: give it room, but keep the desktop responsive.
+Nice=5
+MemoryHigh=700M
+MemoryMax=1G
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

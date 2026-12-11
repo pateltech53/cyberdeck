@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "DejaVu Sans", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "DejaVu Sans Mono", Menlo, monospace;
+
+  /* Graphite surfaces, matching the watch app. */
+  --color-base: #0d0e11;
+  --color-side: #111216;
+  --color-surface: #18191e;
+  --color-raised: #212329;
+  --color-line: rgb(255 255 255 / 0.07);
+  --color-line-strong: rgb(255 255 255 / 0.13);
+
+  --color-ink: #ececf1;
+  --color-dim: #a1a3ad; /* 7.6:1 on base */
+  --color-faint: #80838e; /* 5.0:1 on base */
+
+  /* Berry red and leaf green from the mascot. */
+  --color-berry: #ec3c63;
+  --color-berry-soft: rgb(236 60 99 / 0.14);
+  --color-leaf: #74d35f;
+  --color-amber: #f2b24c;
+}
+
+:root {
+  color-scheme: dark;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+::selection {
+  background: rgb(236 60 99 / 0.35);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.12) transparent;
+}
+
+@layer base {
+  /* In a layer, so utilities such as focus-visible:outline-none can override it. */
+  :focus-visible {
+    outline: 2px solid var(--color-berry);
+    outline-offset: 2px;
+  }
+}
+
+/* ---- assistant markdown ---- */
+.md {
+  line-height: 1.7;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p, .md ul, .md ol, .md pre, .md table, .md blockquote { margin: 0 0 0.9em; }
+.md h1, .md h2, .md h3 { font-weight: 650; line-height: 1.3; margin: 1.3em 0 0.5em; }
+.md h1 { font-size: 1.35em; }
+.md h2 { font-size: 1.2em; }
+.md h3 { font-size: 1.05em; }
+.md ul, .md ol { padding-left: 1.4em; }
+.md ul { list-style: disc; }
+.md ol { list-style: decimal; }
+.md li { margin: 0.25em 0; }
+.md li::marker { color: var(--color-faint); }
+.md a { color: #ff7a98; text-decoration: underline; text-underline-offset: 2px; }
+.md strong { font-weight: 650; color: #fff; }
+.md em { color: #d8d9e0; }
+.md blockquote { border-left: 2px solid var(--color-line-strong); padding-left: 1em; color: var(--color-dim); }
+.md hr { border: 0; border-top: 1px solid var(--color-line); margin: 1.4em 0; }
+.md :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: var(--color-raised);
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  padding: 0.12em 0.38em;
+}
+.md pre {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  background: #08090b;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  padding: 0.9em 1.1em;
+  overflow-x: auto;
+}
+.md table { border-collapse: collapse; display: block; overflow-x: auto; }
+.md th, .md td { border: 1px solid var(--color-line-strong); padding: 0.4em 0.75em; text-align: left; }
+.md th { background: var(--color-surface); font-weight: 600; }
+
+/* The streaming caret. */
+.caret::after {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.17em;
+  border-radius: 2px;
+  background: var(--color-berry);
+  animation: blink 1s steps(2, start) infinite;
+}
+@keyframes blink { to { visibility: hidden; } }
+
+/* "Thinking…" with a light sweeping across it. */
+.shimmer {
+  color: transparent;
+  background: linear-gradient(90deg, var(--color-faint) 0%, var(--color-faint) 40%, var(--color-ink) 50%, var(--color-faint) 60%, var(--color-faint) 100%);
+  background-size: 250% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: sweep 2.2s linear infinite;
+}
+@keyframes sweep {
+  from { background-position: 100% 0; }
+  to { background-position: -150% 0; }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 320ms var(--ease-out) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+  .shimmer { animation: none; color: var(--color-dim); background: none; }
+  .caret::after { animation: none; }
+}
